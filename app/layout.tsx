@@ -1,21 +1,19 @@
-import type { Metadata } from "next";
-import "./globals.css";
+import type { Metadata } from 'next';
+import './globals.css';
 
 export const metadata: Metadata = {
-  title: "Dirty Money: Redline",
-  description: "Web Racing Sim",
+  title: 'Dirty Money: Redline',
+  description: 'Web Racing Game',
 };
 
 export default function RootLayout({
   children,
-}: Readonly<{
+}: {
   children: React.ReactNode;
-}>) {
+}) {
   return (
     <html lang="en">
-      <body className="antialiased bg-black overflow-hidden select-none">
-        {children}
-      </body>
+      <body>{children}</body>
     </html>
   );
 }
